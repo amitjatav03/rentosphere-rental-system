@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: gilroy;
+    src: url(./assets/fonts/Gilroy-Medium.ttf);
+}
+
+@font-face {
+    font-family: gilroy-bold;
+    src: url(./assets/fonts/Gilroy-Bold.ttf);
+}
+
+@font-face {
+    font-family: golos;
+    src: url(./assets/fonts/GolosText-VariableFont_wght.ttf);
+}
