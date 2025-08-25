@@ -29,9 +29,9 @@ const Testimonials = () => {
                 testimonialData.map(data => (
                     <div className='h-[60vh] w-full flex flex-col gap-4 rounded-lg overflow-hidden'>
                         <img className='h-[75%] w-full object-cover object-top' src={data.pic} alt="" />    
-                        <div>
+                        <div className='px-1'>
                             <h2 className='text-slate-700'>{data.name}</h2>
-                            <p className=' text-slate-500 text-sm'>{data.msg}</p>
+                            <p className='text-slate-500 text-sm'>{data.msg}</p>
                         </div>
                     </div>
                 ))

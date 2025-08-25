@@ -31,7 +31,7 @@ const WhyChooseUs = () => {
   return (
     <div className='w-[90vw] mx-auto px-5 py-10'>
         <h1 className='text-4xl font-bold font-[gilroy-bold] my-10'>Why Choose Us</h1>
-        <div className='grid grid-cols-4 gap-5'>
+        <div className='grid grid-cols-4 gap-4'>
             {
                 works.map((work, idx) => {
                     return <div id={idx} className='border-1 border-zinc-300 rounded-xl flex justify-center items-center flex-col py-20 gap-6'>
